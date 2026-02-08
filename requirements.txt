@@ -1,0 +1,12 @@
+torch>=2.0
+transformers>=4.30
+datasets
+sentencepiece
+accelerate
+fastapi
+uvicorn
+pytest
+nltk
+rouge-score
+tensorboard
+python-dotenv
